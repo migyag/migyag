@@ -1,16 +1,17 @@
-## Hi there 👋
+# About Me - mingyang peng
 
-<!--
-**migyag/migyag** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **senior-year Software Engineering student** with a focus on practical development.
 
-Here are some ideas to get you started:
+### Technical Background
+- Proficient in **ROS 2** (Robot Operating System 2) for robotic system development.
+- Interested in **IoT (Internet of Things)** and **application development**, with a passion for turning technical ideas into usable products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Course Expectation (Software Maintenance and Evolution)
+- Master **system optimization** methods to improve the performance and stability of existing software.
+- Deepen skills in **Git advanced operations** (e.g., branch management, conflict resolution, PR workflows) for collaborative development.
+
+### Hobbies
+- **Photography**: Capturing daily moments and natural landscapes, with a preference for street photography and portrait shooting.
+
+### Connect with Me
+- Feel free to explore my repositories or discuss technical topics related to ROS 2, IoT, or development!
